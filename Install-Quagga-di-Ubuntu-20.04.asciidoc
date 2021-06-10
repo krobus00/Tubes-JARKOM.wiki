@@ -1,5 +1,5 @@
 sudo apt install quagga
-
+```
 echo 'net.ipv4.conf.all.forwarding=1' | tee -a /etc/sysctl.conf
 echo 'net.ipv4.conf.default.forwarding=1' | tee -a /etc/sysctl.conf
 
@@ -33,3 +33,4 @@ echo 'isisd=yes' >> /etc/quagga/daemons
 echo 'babeld=yes' >> /etc/quagga/daemons
 echo 'vtysh_enable=yes' > /etc/quagga/debian.conf
 
+```
