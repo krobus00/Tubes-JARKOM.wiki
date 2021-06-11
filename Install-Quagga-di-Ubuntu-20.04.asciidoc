@@ -1,4 +1,6 @@
+```
 sudo apt install quagga
+```
 
 ```
 sudo sysctl -w net.ipv4.conf.all.forwarding=1
